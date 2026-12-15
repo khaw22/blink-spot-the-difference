@@ -1,0 +1,39 @@
+/* BLINK page shell: the game itself is one 1280x720 canvas; the page only
+   centres it on a calm backdrop so it plays well in a desktop browser. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(1200px 700px at 50% 30%, #22304f 0%, #101828 62%, #0a101d 100%);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #dbe7ff;
+}
+
+.stage {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 16px;
+}
+
+canvas#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  background: #eef2f8;
+}
+
+.caption {
+  margin: 0;
+  font-size: 14px;
+  color: #9fb3d9;
+  text-align: center;
+}
